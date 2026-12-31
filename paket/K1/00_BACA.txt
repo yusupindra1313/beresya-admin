@@ -1,0 +1,56 @@
+====================================================
+PAKET ADMIN — CAROUSEL BERES.YA (K1: UJI NORMALITAS)
+====================================================
+Jadwal Tayang : Jumat, 1 Januari 2027 • 12.00 WITA
+Format        : Carousel 5 Slide (1080x1440 / 3:4)
+Urutan Slide  : 01_slide_cover.jpg -> 02_slide_prompt.jpg -> 03_slide_langkah.jpg -> 04_slide_etika.jpg -> 05_slide_cta.jpg
+
+CHECKLIST UPLOAD:
+[ ] TikTok (@beres_ya): Upload mode foto berurutan 01-05.
+[ ] Instagram (@beres.ya): WAJIB Collab dengan @yusupiw13.
+[ ] Facebook (Beres ya): Upload gambar 01-05 berurutan.
+[ ] Sematkan Komentar Pin di menit pertama.
+[ ] Balas setiap komentar dalam 60 menit pertama.
+
+----------------------------------------------------
+CAPTION TIKTOK
+----------------------------------------------------
+Uji normalitas SPSS nggak normal? Jangan panik, apalagi sampai ngubah datanya.
+
+Geser ke slide 2 buat salin prompt-nya. AI cukup bantu jelasin opsi langkah dan konsekuensinya—keputusan tetap kamu yang tentukan bareng pembimbing.
+
+Prompt analisis data lainnya ada di ebook Skripsi Pakai AI, link di bio: lynk.id/beresya
+
+#ujinormalitas #spss #olahdata #skripsi #beresya
+
+----------------------------------------------------
+CAPTION INSTAGRAM CAROUSEL
+----------------------------------------------------
+Hasil uji normalitasmu menunjukkan Sig. < 0,05? Jangan langsung menghapus responden atau memaksa data jadi normal.
+
+Slide 2 berisi prompt yang bisa langsung kamu salin untuk memahami pilihan langkah yang aman beserta konsekuensinya. Tetap cek data aslimu dan konsultasikan keputusan akhirnya ke dosen pembimbing.
+
+AI itu asisten, bukan penulis. Rujukan: Panduan GenAI Ditjen Diktiristek 2024 (cetakan ke-2, 2025).
+
+Simpan postingan ini buat jaga-jaga saat olah data, dan kirim ke teman satu bimbinganmu. Prompt lengkap Bab 3–4 lainnya ada di panduan gratis & ebook Skripsi Pakai AI: lynk.id/beresya
+
+#ujinormalitas #spss #olahdata #skripsi #beresya
+
+----------------------------------------------------
+CAPTION FACEBOOK
+----------------------------------------------------
+Hasil uji normalitas SPSS nggak normal? Jangan langsung mengubah atau menghapus data aslimu.
+
+Geser ke slide 2 untuk menyalin prompt yang membantu menjelaskan pilihan langkah dan konsekuensinya secara jelas. Keputusan tetap kamu yang ambil bersama dosen pembimbing.
+
+Selaras dengan Panduan GenAI Ditjen Diktiristek 2024 (cetakan ke-2, 2025). Panduan gratis dan ebook Skripsi Pakai AI ada di lynk.id/beresya.
+
+----------------------------------------------------
+KOMENTAR PIN (sematkan di menit pertama)
+----------------------------------------------------
+Prompt lengkapnya (gratis) ada di panduan kilat, link di bio: lynk.id/beresya. Kamu lagi macet di uji yang mana sekarang?
+
+----------------------------------------------------
+ALT TEXT
+----------------------------------------------------
+Carousel edukasi 5 slide dari beres.ya berjudul "Uji normalitas nggak normal? Jangan ubah datanya." Menampilkan contoh tabel Tests of Normality SPSS, prompt AI aman untuk memahami opsi uji pada slide 2, checklist langkah pengecekan, pengingat etika AI sesuai Panduan GenAI Ditjen Diktiristek 2024 (cetakan ke-2, 2025), serta ajakan menyimpan dan membagikan postingan.
